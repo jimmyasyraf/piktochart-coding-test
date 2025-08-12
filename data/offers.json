@@ -1,0 +1,35 @@
+[
+  {
+    "applies_to": ["R01"],
+    "condition": {
+      "type": "pairs",
+      "min_quantity": 2
+    },
+    "benefit": {
+      "type": "percentage_discount",
+      "value": 50
+    }
+  },
+  {
+    "applies_to": ["B01", "G01"],
+    "condition": {
+      "type": "min_quantity",
+      "min_quantity": 3
+    },
+    "benefit": {
+      "type": "fixed_discount",
+      "value": 2.00
+    }
+  },
+  {
+    "applies_to": ["R01", "G01", "B01"],
+    "condition": {
+      "type": "total_over",
+      "threshold": 100
+    },
+    "benefit": {
+      "type": "percentage_discount",
+      "value": 10
+    }
+  }
+]
